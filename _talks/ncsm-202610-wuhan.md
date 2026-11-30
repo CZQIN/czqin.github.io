@@ -9,11 +9,13 @@ date: 2025-10-9 to 2025-10-13
 location: "Wuhan, China"
 ---
 
-Photos with Bowen and Haonan
+Photos with Bowen and Haonan  
+与史博文和侯浩楠合影
 <p align="left">
   <img src="/images/talks/ncsm-202610-wuhan-2.jpg" width="500">
 </p>
-Photos with Prof. Sun
+Photos with Prof. Sun  
+与孙海教授合影
 <p align="left">
   <img src="/images/talks/ncsm-202610-wuhan-3.jpg" width="500">
 </p>
