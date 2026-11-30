@@ -1,11 +1,10 @@
 ---
-title: "Invited talk at The Tenth Asian Symposium on Computational Heat Transfer and Fluid Flow (第十届亚洲计算传热与流体流动会议)"
+title: "Invited talk at The 19th National Conference on Seepage Mechanics (第十九届全国渗流力学学术会议)"
 collection: talks
 type: "Talk"
-permalink: /talks/ASCHT-202510-wuhan
-slidesurl: 'http://czqin.github.io/files/ASCHT-202510-wuhan-program.pdf'
-venue: "Optics Valley Kingdom Plaza Hotel"
-date: 2025-10-9 to 2025-10-13
+permalink: /talks/ncsm-202610-wuhan
+venue: "Miles International Hotel Wuhan"
+date: 2026-10-30 to 2026-11-01
 location: "Wuhan, China"
 ---
 
