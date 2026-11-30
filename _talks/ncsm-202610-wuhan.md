@@ -9,11 +9,11 @@ date: 2025-10-9 to 2025-10-13
 location: "Wuhan, China"
 ---
 
-Modeling of Flow and Transport in Multiscale Digital Rocks
+Photos with Bowen and Haonan
 <p align="left">
   <img src="/images/talks/ncsm-202610-wuhan-2.jpg" width="500">
 </p>
-Modeling of Flow and Transport in Multiscale Digital Rocks
+Photos with Prof. Sun
 <p align="left">
   <img src="/images/talks/ncsm-202610-wuhan-3.jpg" width="500">
 </p>
