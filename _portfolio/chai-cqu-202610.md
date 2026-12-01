@@ -7,5 +7,5 @@ location: "chongqing, China"
 collection: portfolio
 ---
 <p align="left">
-  <img src="/images/moments/chai-cqu-202611-1.jpg" alt=" " width="500">
+  <img src="/images/moments/chai-cqu-202610-1.jpg" alt=" " width="500">
 </p>
